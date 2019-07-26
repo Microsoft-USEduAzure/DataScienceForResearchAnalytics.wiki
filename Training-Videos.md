@@ -6,7 +6,7 @@
 
 
 ## Introduction to Machine Learning and Data Science with Microsoft Azure
-Charles Rice and Shimail Gillani from Microsoft collaborate with four Masters of Business Analytics students from the McCombs School of Business at the University of Texas at Austin to walk you through getting started with Data Science and Machine Learning in Azure. 
+Charles Rice and Shimail Gillani from Microsoft collaborate with four Masters of Science in Business Analytics students from the McCombs School of Business at the University of Texas at Austin to walk you through getting started with Data Science and Machine Learning in Azure. 
 
 ### [Introduction to Azure Notebooks](https://www.youtube.com/watch?v=lvqdap1PPOU&list=PLmlyXr9DRjskd3heUO_xJ8cmQ-7FwwyaA&index=1)
 Develop and run code from anywhere using Jupyter Notebooks on Azure through Azure Notebooks.  
