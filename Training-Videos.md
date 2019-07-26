@@ -1,4 +1,3 @@
-# Training Videos
 - [Introduction to Machine Learning and Data Science with Microsoft Azure](#introduction-to-machine-learning-and-data-science-with-microsoft-azure)
     - [Introduction to Azure Notebooks](#Introduction-to-Azure-Notebooks)
     - [Analyze NASA climate data with Azure Notebooks](#Analyze-NASA-climate-data-with-Azure-Notebooks)
