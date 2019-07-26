@@ -1,4 +1,4 @@
-# Welcome
+### Updates
 
 We are proud to announce that our Introduction to Machine Learning and Data Science in Azure videos have been published!
 
