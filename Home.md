@@ -8,6 +8,6 @@ Please either visit our **YouTube** channel or **Training Videos** playlists bel
 ### Updates 
 
 We are proud to announce that our Introduction to Machine Learning and Data Science in Azure videos have been published!
-
-![Introduction to Data Science in Microsoft Azure](./media/training-videos/intro-banner.png)
+<a href="https://github.com/Microsoft-USEduAzure/DataScienceForResearchAnalytics/wiki/Training-Videos">
+![Introduction to Data Science in Microsoft Azure](./media/training-videos/intro-banner.png)</a>
 
