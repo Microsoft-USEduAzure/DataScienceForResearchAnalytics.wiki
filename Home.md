@@ -1,10 +1,11 @@
-### Updates
+Please either visit the visit the **YouTube** channel or **Training Videos** page to access playlists! 
+
+- [YouTube Channel](https://www.youtube.com/channel/UCqQeB8xW0AFkjGPhObJItAA)
+- [Training Videos](./Training-Videos)
+
+### Updates 
 
 We are proud to announce that our Introduction to Machine Learning and Data Science in Azure videos have been published!
 
 ![Introduction to Data Science in Microsoft Azure](./media/training-videos/intro-banner.png)
 
-Please either visit the **Training Videos** page or visit the **YouTube** channel directly to view the videos! 
-
-- [Training Videos](./Training-Videos)
-- [YouTube Channel](https://www.youtube.com/playlist?list=PLmlyXr9DRjskd3heUO_xJ8cmQ-7FwwyaA)
