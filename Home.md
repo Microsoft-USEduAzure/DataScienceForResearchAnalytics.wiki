@@ -1,6 +1,6 @@
 Welcome to our Data Science For Research Analytics repository ([http://aka.ms/Learn/Research](http://aka.ms/Learn/Research))
 
-Please either visit the visit the **YouTube** channel or **Training Videos** page to access playlists! 
+Please either visit our **YouTube** channel or **Training Videos** playlists below! 
 
 - [Our YouTube Channel](https://www.youtube.com/channel/UCqQeB8xW0AFkjGPhObJItAA)
 - [Access Training Videos from our Team](./Training-Videos)
