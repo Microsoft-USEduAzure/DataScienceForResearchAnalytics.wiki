@@ -1,4 +1,4 @@
-Welcome to Data Science For Research Analytics Repository
+Welcome to our Data Science For Research Analytics repository
 
 Please either visit the visit the **YouTube** channel or **Training Videos** page to access playlists! 
 
