@@ -1,7 +1,7 @@
 Please either visit the visit the **YouTube** channel or **Training Videos** page to access playlists! 
 
-- [YouTube Channel](https://www.youtube.com/channel/UCqQeB8xW0AFkjGPhObJItAA)
-- [Training Videos](./Training-Videos)
+- [Our YouTube Channel](https://www.youtube.com/channel/UCqQeB8xW0AFkjGPhObJItAA)
+- [Access Training Videos from our Team](./Training-Videos)
 
 ### Updates 
 
